@@ -2,6 +2,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import uvicorn
 from api.main import router as apiRouter
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 # from admin.main import router as adminRouter
 from fastapi.staticfiles import StaticFiles
 # import ssl
